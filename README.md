@@ -19,13 +19,7 @@ It follows your Omarchy theme and language (English, Spanish, German, French, It
 
 ## Install
 
-You need factum first ([more about installing it](https://talentohq.github.io/factum/#install)):
-
-```sh
-curl -fsSL https://talentohq.github.io/factum/install | bash
-```
-
-Then the plugin:
+You need factum first: see [how to install factum](https://talentohq.github.io/factum/#install). Then:
 
 ```sh
 omarchy plugin add https://github.com/talentohq/factum-plugin --enable

@@ -195,6 +195,9 @@ BarWidget {
     if (queue.length === 0) { finish(); return }
     currentJob = queue.shift()
     // `env` reports a missing factum as exit code 127 instead of failing to start.
+    lines = []
+    received = 0
+    tooLarge = false
     proc.command = ["env", "factum", "--json"].concat(root.demo ? ["--demo"] : []).concat(currentJob.args)
     proc.running = true
   }
@@ -208,14 +211,34 @@ BarWidget {
     if (fetchAgain) { fetchAgain = false; Qt.callLater(refresh) }
   }
 
+  // What the current command has printed so far, line by line. The cap is applied while reading:
+  // an answer larger than Model.MAX_OUTPUT stops the command and is never held whole in memory.
+  property var lines: []
+  property int received: 0
+  property bool tooLarge: false
+
   Process {
     id: proc
-    stdout: StdioCollector { id: stdoutCollector }
+    stdout: SplitParser {
+      onRead: function(line) {
+        if (root.tooLarge) return
+        root.received += line.length + 1
+        if (root.received > Model.MAX_OUTPUT) {
+          root.tooLarge = true
+          root.lines = []
+          proc.running = false
+          return
+        }
+        root.lines.push(line)
+      }
+    }
     onExited: function(exitCode) {
       var job = root.currentJob
-      root.outputs[job.key] = { code: exitCode, stdout: stdoutCollector.text }
+      var run = { code: exitCode, stdout: root.tooLarge ? "" : root.lines.join("\n"), tooLarge: root.tooLarge }
+      root.lines = []
+      root.outputs[job.key] = run
       // Without factum, or with an error in the main command, there is nothing more to ask.
-      if (job.key === "aging" && (exitCode === 127 || !Model.envelope(stdoutCollector.text).ok)) root.queue = []
+      if (job.key === "aging" && (exitCode === 127 || !Model.answer(run).ok)) root.queue = []
       root.runNext()
     }
   }

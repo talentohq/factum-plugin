@@ -19,7 +19,16 @@ It follows your Omarchy theme and language (English, Spanish, German, French, It
 
 ## Install
 
-You need factum first: see [how to install factum](https://talentohq.github.io/factum/#install). Then:
+You need factum first. Its Arch package, from the [v1.0.0 release](https://github.com/talentohq/factum/releases/tag/v1.0.0), checked against its published checksum:
+
+```sh
+curl -fLO https://github.com/talentohq/factum/releases/download/v1.0.0/factum-1.0.0-1-x86_64.pkg.tar.zst
+curl -fLO https://github.com/talentohq/factum/releases/download/v1.0.0/factum-1.0.0-1-x86_64.pkg.tar.zst.sha256
+sha256sum -c factum-1.0.0-1-x86_64.pkg.tar.zst.sha256
+sudo pacman -U factum-1.0.0-1-x86_64.pkg.tar.zst
+```
+
+([More about factum](https://talentohq.github.io/factum/).) Then the plugin:
 
 ```sh
 omarchy plugin add https://github.com/talentohq/factum-plugin --enable

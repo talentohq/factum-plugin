@@ -157,3 +157,11 @@ test("every language has the same strings as English", () => {
     assert.deepEqual(keys, en, lang)
   }
 })
+
+test("an answer cut off for being too large is an error, not an empty answer", () => {
+  assert.equal(M.answer({ code: -1, stdout: "", tooLarge: true }).code, "too_large")
+  assert.equal(M.answer({ code: 0, stdout: '{"ok": true, "data": {}}' }).ok, true)
+  const s = summarize({ aging: { code: 143, stdout: "", tooLarge: true } })
+  assert.equal(s.status, "error")
+  assert.equal(s.code, "too_large")
+})

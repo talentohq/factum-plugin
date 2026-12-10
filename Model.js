@@ -75,6 +75,14 @@ function envelope(raw) {
   return { ok: false, data: null, code: clean(err.code, 40) || "error", message: clean(err.message, 160) }
 }
 
+// One command's answer, as kept by the bar ({code, stdout, tooLarge}): an answer cut off for
+// being larger than MAX_OUTPUT is an error, not an empty answer.
+function answer(run) {
+  var r = run || {}
+  if (r.tooLarge) return { ok: false, data: null, code: "too_large", message: "" }
+  return envelope(r.stdout)
+}
+
 // The calendar quarter of a date: {year, quarter, period: "2026-Q4"}.
 function quarterOf(date) {
   var d = date || new Date()
@@ -197,23 +205,23 @@ function summarize(outputs, date) {
   var out = outputs || {}
   var agingRun = out.aging || {}
   if (agingRun.code === 127) return { status: "missing" }
-  var aging = envelope(agingRun.stdout)
+  var aging = answer(agingRun)
   // factum is installed but has never been used: nothing to show yet, and nothing wrong.
   if (aging.code === "no_database") return { status: "setup" }
   if (!aging.ok) return { status: "error", code: aging.code, message: aging.message }
 
   var s = { status: "ready", owed: owed(aging.data), drafts: null, recurringDue: 0, unbilled: null, quarter: null }
 
-  var d = envelope((out.drafts || {}).stdout)
+  var d = answer(out.drafts)
   if (d.ok) s.drafts = drafts(d.data)
 
-  var r = envelope((out.recurring || {}).stdout)
+  var r = answer(out.recurring)
   if (r.ok) s.recurringDue = Array.isArray(r.data.items) ? Math.min(r.data.items.length, MAX_ROWS) : 0
 
-  var t = envelope((out.time || {}).stdout)
+  var t = answer(out.time)
   if (t.ok) s.unbilled = unbilled(t.data)
 
-  var p = envelope((out.period || {}).stdout)
+  var p = answer(out.period)
   if (p.ok) s.quarter = quarter(p.data, date)
 
   return s

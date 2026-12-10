@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "talentohq.factum",
+  "name": "factum",
+  "version": "1.0.0",
+  "author": "TalentoHQ",
+  "description": "What you are owed, in the bar, from factum: local invoicing your AI agent can run",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "factum",
+    "description": "What you are owed, what is left to do and your quarter, from factum",
+    "category": "Info",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

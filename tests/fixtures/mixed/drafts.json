@@ -1,0 +1,27 @@
+{
+ "ok": true,
+ "status": "done",
+ "data": {
+  "items": [
+   {
+    "id": "D-1",
+    "currency": "EUR",
+    "total": "1000.00"
+   },
+   {
+    "id": "D-2",
+    "currency": "EUR",
+    "total": "250.00"
+   },
+   {
+    "id": "D-3",
+    "currency": "GBP",
+    "total": "90.00"
+   }
+  ],
+  "total": 3,
+  "returned": 3,
+  "next": null
+ },
+ "warnings": []
+}

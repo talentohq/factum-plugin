@@ -1,0 +1,60 @@
+{
+  "tooltip.owed": "You are owed %1",
+  "tooltip.owedOverdue": "You are owed %1 · %2 overdue",
+  "tooltip.nothing": "factum · nobody owes you anything",
+  "tooltip.missing": "factum is not installed",
+  "tooltip.error": "factum answered with an error",
+  "tooltip.hide": "Right click hides the amounts",
+  "tooltip.show": "Right click shows the amounts",
+  "card.demo": "sample data",
+  "card.loading": "Reading factum…",
+  "card.missingTitle": "factum is not installed",
+  "card.missingBody": "This widget shows what factum knows: who owes you, what is left to do and your quarter. Install factum to see yours here.",
+  "card.howToInstall": "How to install factum",
+  "card.errorTitle": "factum answered with an error",
+  "card.owed": "You are owed",
+  "card.invoices": {
+    "one": "%1 invoice",
+    "other": "%1 invoices"
+  },
+  "card.overdueLabel": "Overdue",
+  "card.nothingOwed": "Nobody owes you anything.",
+  "card.daysLate": {
+    "one": "%1 day late",
+    "other": "%1 days late"
+  },
+  "card.dueToday": "due today",
+  "card.dueIn": {
+    "one": "due in %1 day",
+    "other": "due in %1 days"
+  },
+  "card.more": {
+    "one": "and %1 more",
+    "other": "and %1 more"
+  },
+  "card.todo": "To do",
+  "card.drafts": {
+    "one": "%1 draft not issued",
+    "other": "%1 drafts not issued"
+  },
+  "card.recurring": {
+    "one": "%1 recurring invoice due today",
+    "other": "%1 recurring invoices due today"
+  },
+  "card.hours": "Hours not invoiced",
+  "card.nameAndMore": {
+    "one": "%1 and %2 more",
+    "other": "%1 and %2 more"
+  },
+  "card.nothingTodo": "Nothing pending.",
+  "card.quarter": "This quarter · Q%1 %2",
+  "card.invoiced": "Invoiced, before tax",
+  "card.collected": "Collected",
+  "card.vat": "VAT to pay, estimate",
+  "card.vatBack": "VAT to reclaim, estimate",
+  "card.open": "Open factum",
+  "tooltip.setup": "factum · open it to start",
+  "card.setupTitle": "factum is ready",
+  "card.setupBody": "Open factum and fill in your details. What you are owed will show up here from your first invoice.",
+  "tooltip.hidden": "factum · amounts hidden"
+}

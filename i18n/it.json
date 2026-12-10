@@ -1,0 +1,60 @@
+{
+  "tooltip.owed": "Ti devono %1",
+  "tooltip.owedOverdue": "Ti devono %1 · %2 scaduti",
+  "tooltip.nothing": "factum · nessuno ti deve niente",
+  "tooltip.missing": "factum non è installato",
+  "tooltip.error": "factum ha risposto con un errore",
+  "tooltip.hide": "Clic destro nasconde gli importi",
+  "tooltip.show": "Clic destro mostra gli importi",
+  "card.demo": "dati di esempio",
+  "card.loading": "Lettura di factum…",
+  "card.missingTitle": "factum non è installato",
+  "card.missingBody": "Questo widget mostra ciò che sa factum: chi ti deve, cosa resta da fare e il tuo trimestre. Installa factum per vedere qui i tuoi dati.",
+  "card.howToInstall": "Come installare factum",
+  "card.errorTitle": "factum ha risposto con un errore",
+  "card.owed": "Ti devono",
+  "card.invoices": {
+    "one": "%1 fattura",
+    "other": "%1 fatture"
+  },
+  "card.overdueLabel": "Scaduto",
+  "card.nothingOwed": "Nessuno ti deve niente.",
+  "card.daysLate": {
+    "one": "%1 giorno di ritardo",
+    "other": "%1 giorni di ritardo"
+  },
+  "card.dueToday": "scade oggi",
+  "card.dueIn": {
+    "one": "scade tra %1 giorno",
+    "other": "scade tra %1 giorni"
+  },
+  "card.more": {
+    "one": "e altri %1",
+    "other": "e altri %1"
+  },
+  "card.todo": "Da fare",
+  "card.drafts": {
+    "one": "%1 bozza non emessa",
+    "other": "%1 bozze non emesse"
+  },
+  "card.recurring": {
+    "one": "%1 fattura ricorrente da preparare oggi",
+    "other": "%1 fatture ricorrenti da preparare oggi"
+  },
+  "card.hours": "Ore non fatturate",
+  "card.nameAndMore": {
+    "one": "%1 e altri %2",
+    "other": "%1 e altri %2"
+  },
+  "card.nothingTodo": "Niente in sospeso.",
+  "card.quarter": "Questo trimestre · T%1 %2",
+  "card.invoiced": "Fatturato, imponibile",
+  "card.collected": "Incassato",
+  "card.vat": "IVA da versare, stima",
+  "card.vatBack": "IVA a credito, stima",
+  "card.open": "Apri factum",
+  "tooltip.setup": "factum · aprilo per iniziare",
+  "card.setupTitle": "factum è pronto",
+  "card.setupBody": "Apri factum e inserisci i tuoi dati. Dalla prima fattura vedrai qui chi ti deve.",
+  "tooltip.hidden": "factum · importi nascosti"
+}

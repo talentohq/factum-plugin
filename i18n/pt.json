@@ -1,0 +1,60 @@
+{
+  "tooltip.owed": "Devem-lhe %1",
+  "tooltip.owedOverdue": "Devem-lhe %1 · %2 vencido",
+  "tooltip.nothing": "factum · ninguém lhe deve nada",
+  "tooltip.missing": "O factum não está instalado",
+  "tooltip.error": "O factum respondeu com um erro",
+  "tooltip.hide": "Clique direito oculta os valores",
+  "tooltip.show": "Clique direito mostra os valores",
+  "card.demo": "dados de exemplo",
+  "card.loading": "A ler o factum…",
+  "card.missingTitle": "O factum não está instalado",
+  "card.missingBody": "Este widget mostra o que o factum sabe: quem lhe deve, o que falta fazer e o seu trimestre. Instale o factum para ver aqui os seus dados.",
+  "card.howToInstall": "Como instalar o factum",
+  "card.errorTitle": "O factum respondeu com um erro",
+  "card.owed": "Devem-lhe",
+  "card.invoices": {
+    "one": "%1 fatura",
+    "other": "%1 faturas"
+  },
+  "card.overdueLabel": "Vencido",
+  "card.nothingOwed": "Ninguém lhe deve nada.",
+  "card.daysLate": {
+    "one": "%1 dia de atraso",
+    "other": "%1 dias de atraso"
+  },
+  "card.dueToday": "vence hoje",
+  "card.dueIn": {
+    "one": "vence dentro de %1 dia",
+    "other": "vence dentro de %1 dias"
+  },
+  "card.more": {
+    "one": "e mais %1",
+    "other": "e mais %1"
+  },
+  "card.todo": "Por fazer",
+  "card.drafts": {
+    "one": "%1 rascunho por emitir",
+    "other": "%1 rascunhos por emitir"
+  },
+  "card.recurring": {
+    "one": "%1 fatura recorrente para hoje",
+    "other": "%1 faturas recorrentes para hoje"
+  },
+  "card.hours": "Horas por faturar",
+  "card.nameAndMore": {
+    "one": "%1 e mais %2",
+    "other": "%1 e mais %2"
+  },
+  "card.nothingTodo": "Nada pendente.",
+  "card.quarter": "Este trimestre · T%1 %2",
+  "card.invoiced": "Faturado, sem impostos",
+  "card.collected": "Recebido",
+  "card.vat": "IVA a pagar, estimativa",
+  "card.vatBack": "IVA a recuperar, estimativa",
+  "card.open": "Abrir o factum",
+  "tooltip.setup": "factum · abra-o para começar",
+  "card.setupTitle": "O factum está pronto",
+  "card.setupBody": "Abra o factum e preencha os seus dados. A partir da primeira fatura verá aqui o que lhe devem.",
+  "tooltip.hidden": "factum · valores ocultos"
+}

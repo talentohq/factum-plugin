@@ -1,0 +1,60 @@
+{
+  "tooltip.owed": "Te deben %1",
+  "tooltip.owedOverdue": "Te deben %1 · %2 vencido",
+  "tooltip.nothing": "factum · nadie te debe nada",
+  "tooltip.missing": "factum no está instalado",
+  "tooltip.error": "factum ha respondido con un error",
+  "tooltip.hide": "Clic derecho oculta los importes",
+  "tooltip.show": "Clic derecho muestra los importes",
+  "card.demo": "datos de ejemplo",
+  "card.loading": "Leyendo factum…",
+  "card.missingTitle": "factum no está instalado",
+  "card.missingBody": "Este widget muestra lo que sabe factum: quién te debe, qué falta por hacer y tu trimestre. Instala factum para ver aquí lo tuyo.",
+  "card.howToInstall": "Cómo instalar factum",
+  "card.errorTitle": "factum ha respondido con un error",
+  "card.owed": "Te deben",
+  "card.invoices": {
+    "one": "%1 factura",
+    "other": "%1 facturas"
+  },
+  "card.overdueLabel": "Vencido",
+  "card.nothingOwed": "Nadie te debe nada.",
+  "card.daysLate": {
+    "one": "%1 día de retraso",
+    "other": "%1 días de retraso"
+  },
+  "card.dueToday": "vence hoy",
+  "card.dueIn": {
+    "one": "vence en %1 día",
+    "other": "vence en %1 días"
+  },
+  "card.more": {
+    "one": "y %1 más",
+    "other": "y %1 más"
+  },
+  "card.todo": "Por hacer",
+  "card.drafts": {
+    "one": "%1 borrador sin emitir",
+    "other": "%1 borradores sin emitir"
+  },
+  "card.recurring": {
+    "one": "%1 factura recurrente para hoy",
+    "other": "%1 facturas recurrentes para hoy"
+  },
+  "card.hours": "Horas sin facturar",
+  "card.nameAndMore": {
+    "one": "%1 y %2 más",
+    "other": "%1 y %2 más"
+  },
+  "card.nothingTodo": "Nada pendiente.",
+  "card.quarter": "Este trimestre · T%1 %2",
+  "card.invoiced": "Facturado, sin impuestos",
+  "card.collected": "Cobrado",
+  "card.vat": "IVA a pagar, aproximado",
+  "card.vatBack": "IVA a devolver, aproximado",
+  "card.open": "Abrir factum",
+  "tooltip.setup": "factum · ábrelo para empezar",
+  "card.setupTitle": "factum está listo",
+  "card.setupBody": "Abre factum y rellena tus datos. Desde tu primera factura verás aquí lo que te deben.",
+  "tooltip.hidden": "factum · importes ocultos"
+}

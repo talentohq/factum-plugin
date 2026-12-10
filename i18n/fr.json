@@ -1,0 +1,60 @@
+{
+  "tooltip.owed": "On vous doit %1",
+  "tooltip.owedOverdue": "On vous doit %1 · %2 en retard",
+  "tooltip.nothing": "factum · personne ne vous doit rien",
+  "tooltip.missing": "factum n'est pas installé",
+  "tooltip.error": "factum a répondu par une erreur",
+  "tooltip.hide": "Clic droit masque les montants",
+  "tooltip.show": "Clic droit affiche les montants",
+  "card.demo": "données d'exemple",
+  "card.loading": "Lecture de factum…",
+  "card.missingTitle": "factum n'est pas installé",
+  "card.missingBody": "Ce widget montre ce que sait factum : qui vous doit, ce qu'il reste à faire et votre trimestre. Installez factum pour voir ici vos chiffres.",
+  "card.howToInstall": "Installer factum",
+  "card.errorTitle": "factum a répondu par une erreur",
+  "card.owed": "On vous doit",
+  "card.invoices": {
+    "one": "%1 facture",
+    "other": "%1 factures"
+  },
+  "card.overdueLabel": "En retard",
+  "card.nothingOwed": "Personne ne vous doit rien.",
+  "card.daysLate": {
+    "one": "%1 jour de retard",
+    "other": "%1 jours de retard"
+  },
+  "card.dueToday": "échéance aujourd'hui",
+  "card.dueIn": {
+    "one": "échéance dans %1 jour",
+    "other": "échéance dans %1 jours"
+  },
+  "card.more": {
+    "one": "et %1 autre",
+    "other": "et %1 autres"
+  },
+  "card.todo": "À faire",
+  "card.drafts": {
+    "one": "%1 brouillon non émis",
+    "other": "%1 brouillons non émis"
+  },
+  "card.recurring": {
+    "one": "%1 facture récurrente pour aujourd'hui",
+    "other": "%1 factures récurrentes pour aujourd'hui"
+  },
+  "card.hours": "Heures non facturées",
+  "card.nameAndMore": {
+    "one": "%1 et %2 autre",
+    "other": "%1 et %2 autres"
+  },
+  "card.nothingTodo": "Rien en attente.",
+  "card.quarter": "Ce trimestre · T%1 %2",
+  "card.invoiced": "Facturé, hors taxes",
+  "card.collected": "Encaissé",
+  "card.vat": "TVA à payer, estimation",
+  "card.vatBack": "TVA à récupérer, estimation",
+  "card.open": "Ouvrir factum",
+  "tooltip.setup": "factum · ouvrez-le pour commencer",
+  "card.setupTitle": "factum est prêt",
+  "card.setupBody": "Ouvrez factum et saisissez vos coordonnées. Dès votre première facture, vous verrez ici ce qu'on vous doit.",
+  "tooltip.hidden": "factum · montants masqués"
+}

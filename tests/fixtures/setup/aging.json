@@ -1,0 +1,1 @@
+{"ok": false, "error": {"code": "no_database", "message": "There is no factum database yet.", "hint": "Start with your details: open the window (`factum`)."}, "warnings": []}

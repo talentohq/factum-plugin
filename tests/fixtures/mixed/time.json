@@ -1,0 +1,27 @@
+{
+ "ok": true,
+ "status": "done",
+ "data": {
+  "items": [
+   {
+    "id": "T-1",
+    "hours": "3",
+    "client_name": "Nordlicht GmbH",
+    "invoice": null
+   },
+   {
+    "id": "T-2",
+    "hours": "1.25",
+    "client_name": "Alfa SL",
+    "invoice": null
+   },
+   {
+    "id": "T-3",
+    "hours": "2",
+    "client_name": "Beta SL",
+    "invoice": null
+   }
+  ]
+ },
+ "warnings": []
+}

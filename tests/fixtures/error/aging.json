@@ -1,0 +1,8 @@
+{
+  "ok": false,
+  "error": {
+    "code": "database_locked",
+    "message": "The database is busy: another factum is writing. Try again in a moment.",
+    "hint": "factum doctor"
+  }
+}

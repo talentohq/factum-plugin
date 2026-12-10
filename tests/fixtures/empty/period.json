@@ -1,0 +1,20 @@
+{
+  "ok": true,
+  "status": "done",
+  "data": {
+    "period": {
+      "label": "2026-Q4"
+    },
+    "currency": "EUR",
+    "vat": {
+      "output": "0.00",
+      "input": "0.00",
+      "result": "0.00"
+    },
+    "sales": {
+      "total_base": "0.00"
+    },
+    "collected": "0.00"
+  },
+  "warnings": []
+}

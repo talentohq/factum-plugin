@@ -1,0 +1,74 @@
+{
+  "tooltip.owed": "Należności: %1",
+  "tooltip.owedOverdue": "Należności: %1 · %2 po terminie",
+  "tooltip.nothing": "factum · brak należności",
+  "tooltip.missing": "factum nie jest zainstalowany",
+  "tooltip.error": "factum zwrócił błąd",
+  "tooltip.hide": "Prawy klik ukrywa kwoty",
+  "tooltip.show": "Prawy klik pokazuje kwoty",
+  "card.demo": "dane przykładowe",
+  "card.loading": "Odczyt z factum…",
+  "card.missingTitle": "factum nie jest zainstalowany",
+  "card.missingBody": "Ten widżet pokazuje to, co wie factum: kto jest ci winien, co zostało do zrobienia i twój kwartał. Zainstaluj factum, aby zobaczyć tu swoje dane.",
+  "card.howToInstall": "Jak zainstalować factum",
+  "card.errorTitle": "factum zwrócił błąd",
+  "card.owed": "Należności",
+  "card.invoices": {
+    "one": "%1 faktura",
+    "few": "%1 faktury",
+    "many": "%1 faktur",
+    "other": "%1 faktury"
+  },
+  "card.overdueLabel": "Po terminie",
+  "card.nothingOwed": "Brak należności.",
+  "card.daysLate": {
+    "one": "%1 dzień po terminie",
+    "few": "%1 dni po terminie",
+    "many": "%1 dni po terminie",
+    "other": "%1 dnia po terminie"
+  },
+  "card.dueToday": "termin dziś",
+  "card.dueIn": {
+    "one": "termin za %1 dzień",
+    "few": "termin za %1 dni",
+    "many": "termin za %1 dni",
+    "other": "termin za %1 dnia"
+  },
+  "card.more": {
+    "one": "i %1 więcej",
+    "few": "i %1 więcej",
+    "many": "i %1 więcej",
+    "other": "i %1 więcej"
+  },
+  "card.todo": "Do zrobienia",
+  "card.drafts": {
+    "one": "%1 szkic niewystawiony",
+    "few": "%1 szkice niewystawione",
+    "many": "%1 szkiców niewystawionych",
+    "other": "%1 szkicu niewystawionego"
+  },
+  "card.recurring": {
+    "one": "%1 faktura cykliczna na dziś",
+    "few": "%1 faktury cykliczne na dziś",
+    "many": "%1 faktur cyklicznych na dziś",
+    "other": "%1 faktury cyklicznej na dziś"
+  },
+  "card.hours": "Niezafakturowane godziny",
+  "card.nameAndMore": {
+    "one": "%1 i %2 więcej",
+    "few": "%1 i %2 więcej",
+    "many": "%1 i %2 więcej",
+    "other": "%1 i %2 więcej"
+  },
+  "card.nothingTodo": "Nic nie czeka.",
+  "card.quarter": "Ten kwartał · %1 kw. %2",
+  "card.invoiced": "Zafakturowano, netto",
+  "card.collected": "Wpłynęło",
+  "card.vat": "VAT do zapłaty, szacunkowo",
+  "card.vatBack": "VAT do zwrotu, szacunkowo",
+  "card.open": "Otwórz factum",
+  "tooltip.setup": "factum · otwórz, aby zacząć",
+  "card.setupTitle": "factum jest gotowy",
+  "card.setupBody": "Otwórz factum i uzupełnij swoje dane. Od pierwszej faktury zobaczysz tu swoje należności.",
+  "tooltip.hidden": "factum · kwoty ukryte"
+}

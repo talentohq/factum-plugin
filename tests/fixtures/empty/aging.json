@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "status": "done",
+  "data": {
+    "as_of": "2026-12-09",
+    "totals": [],
+    "clients": [],
+    "invoices": []
+  },
+  "warnings": []
+}

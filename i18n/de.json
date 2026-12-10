@@ -1,0 +1,60 @@
+{
+  "tooltip.owed": "Offen: %1",
+  "tooltip.owedOverdue": "Offen: %1 · %2 überfällig",
+  "tooltip.nothing": "factum · keine offenen Rechnungen",
+  "tooltip.missing": "factum ist nicht installiert",
+  "tooltip.error": "factum hat mit einem Fehler geantwortet",
+  "tooltip.hide": "Rechtsklick blendet die Beträge aus",
+  "tooltip.show": "Rechtsklick zeigt die Beträge",
+  "card.demo": "Beispieldaten",
+  "card.loading": "factum wird gelesen…",
+  "card.missingTitle": "factum ist nicht installiert",
+  "card.missingBody": "Dieses Widget zeigt, was factum weiß: wer dir Geld schuldet, was zu tun ist und dein Quartal. Installiere factum, um hier deine Zahlen zu sehen.",
+  "card.howToInstall": "factum installieren",
+  "card.errorTitle": "factum hat mit einem Fehler geantwortet",
+  "card.owed": "Offene Forderungen",
+  "card.invoices": {
+    "one": "%1 Rechnung",
+    "other": "%1 Rechnungen"
+  },
+  "card.overdueLabel": "Überfällig",
+  "card.nothingOwed": "Keine offenen Rechnungen.",
+  "card.daysLate": {
+    "one": "%1 Tag überfällig",
+    "other": "%1 Tage überfällig"
+  },
+  "card.dueToday": "heute fällig",
+  "card.dueIn": {
+    "one": "fällig in %1 Tag",
+    "other": "fällig in %1 Tagen"
+  },
+  "card.more": {
+    "one": "und %1 weiterer",
+    "other": "und %1 weitere"
+  },
+  "card.todo": "Zu erledigen",
+  "card.drafts": {
+    "one": "%1 Entwurf nicht ausgestellt",
+    "other": "%1 Entwürfe nicht ausgestellt"
+  },
+  "card.recurring": {
+    "one": "%1 wiederkehrende Rechnung heute fällig",
+    "other": "%1 wiederkehrende Rechnungen heute fällig"
+  },
+  "card.hours": "Nicht abgerechnete Stunden",
+  "card.nameAndMore": {
+    "one": "%1 und %2 weiterer",
+    "other": "%1 und %2 weitere"
+  },
+  "card.nothingTodo": "Nichts offen.",
+  "card.quarter": "Dieses Quartal · Q%1 %2",
+  "card.invoiced": "Umsatz, netto",
+  "card.collected": "Eingegangen",
+  "card.vat": "USt.-Zahllast, geschätzt",
+  "card.vatBack": "USt.-Erstattung, geschätzt",
+  "card.open": "factum öffnen",
+  "tooltip.setup": "factum · zum Starten öffnen",
+  "card.setupTitle": "factum ist bereit",
+  "card.setupBody": "Öffne factum und trage deine Daten ein. Ab deiner ersten Rechnung siehst du hier deine offenen Forderungen.",
+  "tooltip.hidden": "factum · Beträge ausgeblendet"
+}

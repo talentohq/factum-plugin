@@ -1,0 +1,60 @@
+{
+  "tooltip.owed": "Openstaand: %1",
+  "tooltip.owedOverdue": "Openstaand: %1 · %2 te laat",
+  "tooltip.nothing": "factum · niets openstaand",
+  "tooltip.missing": "factum is niet geïnstalleerd",
+  "tooltip.error": "factum gaf een fout",
+  "tooltip.hide": "Rechtsklik verbergt de bedragen",
+  "tooltip.show": "Rechtsklik toont de bedragen",
+  "card.demo": "voorbeeldgegevens",
+  "card.loading": "factum lezen…",
+  "card.missingTitle": "factum is niet geïnstalleerd",
+  "card.missingBody": "Deze widget toont wat factum weet: wie je geld schuldig is, wat er nog moet gebeuren en je kwartaal. Installeer factum om hier je eigen cijfers te zien.",
+  "card.howToInstall": "factum installeren",
+  "card.errorTitle": "factum gaf een fout",
+  "card.owed": "Openstaand",
+  "card.invoices": {
+    "one": "%1 factuur",
+    "other": "%1 facturen"
+  },
+  "card.overdueLabel": "Te laat",
+  "card.nothingOwed": "Niets openstaand.",
+  "card.daysLate": {
+    "one": "%1 dag te laat",
+    "other": "%1 dagen te laat"
+  },
+  "card.dueToday": "vervalt vandaag",
+  "card.dueIn": {
+    "one": "vervalt over %1 dag",
+    "other": "vervalt over %1 dagen"
+  },
+  "card.more": {
+    "one": "en nog %1",
+    "other": "en nog %1"
+  },
+  "card.todo": "Te doen",
+  "card.drafts": {
+    "one": "%1 concept niet verzonden",
+    "other": "%1 concepten niet verzonden"
+  },
+  "card.recurring": {
+    "one": "%1 terugkerende factuur vandaag",
+    "other": "%1 terugkerende facturen vandaag"
+  },
+  "card.hours": "Niet gefactureerde uren",
+  "card.nameAndMore": {
+    "one": "%1 en nog %2",
+    "other": "%1 en nog %2"
+  },
+  "card.nothingTodo": "Niets openstaand.",
+  "card.quarter": "Dit kwartaal · K%1 %2",
+  "card.invoiced": "Gefactureerd, excl. btw",
+  "card.collected": "Ontvangen",
+  "card.vat": "Te betalen btw, schatting",
+  "card.vatBack": "Terug te vragen btw, schatting",
+  "card.open": "factum openen",
+  "tooltip.setup": "factum · open het om te beginnen",
+  "card.setupTitle": "factum staat klaar",
+  "card.setupBody": "Open factum en vul je gegevens in. Vanaf je eerste factuur zie je hier wat er openstaat.",
+  "tooltip.hidden": "factum · bedragen verborgen"
+}

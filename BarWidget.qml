@@ -194,11 +194,12 @@ BarWidget {
   function runNext() {
     if (queue.length === 0) { finish(); return }
     currentJob = queue.shift()
-    // `env` reports a missing factum as exit code 127 instead of failing to start.
-    lines = []
-    received = 0
-    tooLarge = false
-    proc.command = ["env", "factum", "--json"].concat(root.demo ? ["--demo"] : []).concat(currentJob.args)
+    // The pipe itself caps the answer: `head` stops reading after Model.MAX_OUTPUT bytes, so no
+    // more than that ever reaches the plugin. The script is fixed and the arguments come from
+    // Model.jobs(), never from your data. With pipefail, a missing factum still exits 127, and an
+    // answer cut by `head` exits 141 (factum stopped by SIGPIPE).
+    proc.command = ["bash", "-c", 'set -o pipefail; factum --json "$@" | head -c ' + (Model.MAX_OUTPUT + 1), "factum-bar"]
+      .concat(root.demo ? ["--demo"] : []).concat(currentJob.args)
     proc.running = true
   }
 
@@ -211,37 +212,19 @@ BarWidget {
     if (fetchAgain) { fetchAgain = false; Qt.callLater(refresh) }
   }
 
-  // What the current command has printed so far, line by line. The cap is applied while reading:
-  // an answer larger than Model.MAX_OUTPUT stops the command and is never held whole in memory.
-  property var lines: []
-  property int received: 0
-  property bool tooLarge: false
-
   Process {
     id: proc
-    stdout: SplitParser {
-      onRead: function(line) {
-        if (root.tooLarge) return
-        root.received += line.length + 1
-        if (root.received > Model.MAX_OUTPUT) {
-          root.tooLarge = true
-          root.lines = []
-          proc.running = false
-          return
-        }
-        root.lines.push(line)
-      }
-    }
+    stdout: StdioCollector { id: stdoutCollector }
     onExited: function(exitCode) {
       var job = root.currentJob
-      var run = { code: exitCode, stdout: root.tooLarge ? "" : root.lines.join("\n"), tooLarge: root.tooLarge }
-      root.lines = []
+      var run = { code: exitCode, stdout: exitCode === 141 ? "" : stdoutCollector.text, tooLarge: exitCode === 141 }
       root.outputs[job.key] = run
       // Without factum, or with an error in the main command, there is nothing more to ask.
       if (job.key === "aging" && (exitCode === 127 || !Model.answer(run).ok)) root.queue = []
       root.runNext()
     }
   }
+
 
   // ── When to read ──
   // Qt.callLater runs it once even when both ask in the same moment (the bar gives the widget

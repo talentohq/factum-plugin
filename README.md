@@ -24,11 +24,10 @@ You need factum first. Its Arch package, from the [v1.0.0 release](https://githu
 ```sh
 curl -fLO https://github.com/talentohq/factum/releases/download/v1.0.0/factum-1.0.0-1-x86_64.pkg.tar.zst
 curl -fLO https://github.com/talentohq/factum/releases/download/v1.0.0/factum-1.0.0-1-x86_64.pkg.tar.zst.sha256
-sha256sum -c factum-1.0.0-1-x86_64.pkg.tar.zst.sha256
-sudo pacman -U factum-1.0.0-1-x86_64.pkg.tar.zst
+sha256sum -c factum-1.0.0-1-x86_64.pkg.tar.zst.sha256 && sudo pacman -U factum-1.0.0-1-x86_64.pkg.tar.zst
 ```
 
-([More about factum](https://talentohq.github.io/factum/).) Then the plugin:
+Then the plugin:
 
 ```sh
 omarchy plugin add https://github.com/talentohq/factum-plugin --enable
@@ -62,6 +61,7 @@ Four settings can also go in the widget's entry in `~/.config/omarchy/shell.json
 
 - It runs `factum --json report aging`, `invoice list --status draft`, `recurring due`, `time list --unbilled` and `report period` for this quarter. All are read-only: the plugin never changes your invoices.
 - It reads again when factum's database changes (it watches the file, it does not poll), when you open the card, and once an hour.
+- Each command runs as `factum --json … | head -c` 4 MB, with fixed arguments, so no answer larger than 4 MB ever reaches the shell; a longer one shows an error instead.
 - Everything factum answers is treated as untrusted text: shown as plain text, sizes capped, and never passed to a shell. Opening an invoice runs `factum open <number>` with the number checked first.
 - No network access. Nothing leaves your computer.
 

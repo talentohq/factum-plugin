@@ -23,7 +23,7 @@ Column {
   readonly property color textColor: Commons.Color.popups.text
   readonly property color urgentColor: Commons.Color.urgent
   readonly property real mutedOpacity: 0.62
-  readonly property string installUrl: "https://talentohq.github.io/factum/#install"
+  readonly property string installUrl: "https://github.com/talentohq/factum-plugin#install"
 
   spacing: Style.space(8)
 

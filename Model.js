@@ -58,11 +58,25 @@ function invoiceId(value) {
   return /^[A-Za-z0-9][A-Za-z0-9._\/-]{0,39}$/.test(s) ? s : ""
 }
 
+// Is this text more than MAX_OUTPUT bytes once encoded as UTF-8? The bar reads factum through
+// `head -c MAX_OUTPUT+1`, so a longer answer arrives cut and must be an error, not bad JSON.
+function overCap(text) {
+  if (text.length > MAX_OUTPUT) return true
+  if (text.length * 3 <= MAX_OUTPUT) return false
+  var bytes = 0
+  for (var i = 0; i < text.length; i++) {
+    var c = text.charCodeAt(i)
+    bytes += c < 0x80 ? 1 : c < 0x800 ? 2 : (c >= 0xd800 && c < 0xdc00) ? 4 : (c >= 0xdc00 && c < 0xe000) ? 0 : 3
+    if (bytes > MAX_OUTPUT) return true
+  }
+  return false
+}
+
 // One `factum --json` answer: {ok, data, code, message}. Never throws.
 function envelope(raw) {
   var text = String(raw || "")
   if (text.length === 0) return { ok: false, data: null, code: "no_output", message: "" }
-  if (text.length > MAX_OUTPUT) return { ok: false, data: null, code: "too_large", message: "" }
+  if (overCap(text)) return { ok: false, data: null, code: "too_large", message: "" }
   var parsed
   try {
     parsed = JSON.parse(text)

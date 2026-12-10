@@ -165,3 +165,12 @@ test("an answer cut off for being too large is an error, not an empty answer", (
   assert.equal(s.status, "error")
   assert.equal(s.code, "too_large")
 })
+
+test("the cap counts UTF-8 bytes, not characters", () => {
+  const max = M.MAX_OUTPUT
+  assert.equal(M.overCap("a".repeat(max)), false)
+  assert.equal(M.overCap("a".repeat(max + 1)), true)
+  assert.equal(M.overCap("€".repeat(Math.floor(max / 3))), false)
+  assert.equal(M.overCap("€".repeat(Math.floor(max / 3) + 1)), true)
+  assert.equal(M.envelope("€".repeat(Math.floor(max / 3) + 1)).code, "too_large")
+})
